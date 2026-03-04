@@ -287,8 +287,6 @@ static void kafka_error_callback(rd_kafka_t *rk, int err, const char *reason,
   // fatal errors:
   case RD_KAFKA_RESP_ERR__BAD_COMPRESSION:
   case RD_KAFKA_RESP_ERR__RESOLVE:
-    STATE(backend)->fatal_error = 1;
-  // fall through
 
   // recoverable? errors:
   case RD_KAFKA_RESP_ERR__DESTROY:
